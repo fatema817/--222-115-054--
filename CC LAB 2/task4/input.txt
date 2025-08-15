@@ -1,0 +1,7 @@
+struct Point {
+    int x;
+    float y;
+};
+struct Point p;
+p.x = 10;
+p.y = 20.5;
